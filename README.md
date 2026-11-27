@@ -1,6 +1,29 @@
-Amazon-Carousel-with-React
-----------------------------
+# React Image Slider Carousel
 
-Link to preview  ➡️     https://devmoali.github.io/Amazon-Carousel-with-React/
+A responsive image slider and product carousel component built with React, featuring smooth slide transitions and navigation controls.
 
-Hope it helps if you were searching for Amazon Carousel!
+## Tech Stack
+
+- HTML, React, JavaScript
+
+## Structure
+
+```text
+├── build/
+├── public/
+├── src/
+```
+
+## Getting Started
+
+```bash
+git clone https://github.com/devMohamedA1i/React-Image-Slider-Carousel-Project.git
+cd React-Image-Slider-Carousel-Project
+npm install
+npm run start
+```
+
+## Preview
+
+![React Image Slider Carousel Preview](AmazonCarousel1.png)
+![React Image Slider Carousel Preview](AmazonCarousel2.png)
